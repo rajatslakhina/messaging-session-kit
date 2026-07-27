@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+.swiftpm/
+*.xcuserstate
+xcuserdata/
+Package.resolved
